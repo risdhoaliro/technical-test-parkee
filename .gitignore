@@ -8,9 +8,6 @@ Results/pabot_results/
 # Results/report.html
 
 # Root level test results (ignore)
-output.xml
-log.html
-report.html
 interactive_console_output.xml
 
 # Pabot
