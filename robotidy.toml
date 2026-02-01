@@ -1,0 +1,28 @@
+# Robotidy Configuration
+# Formatter for Robot Framework
+
+[main]
+# Space count for indentation
+space_count = 4
+
+# Line separator
+line_sep = "native"
+
+# Start line (1-based)
+startline = 1
+
+# End line
+endline = -1
+
+# Configure transformers
+configure = [
+    "AlignSettingsSection:enabled=True",
+    "AlignVariablesSection:enabled=True",
+    "AlignTestCasesSection:enabled=True:alignment_type=auto",
+    "AlignKeywordsSection:enabled=True:alignment_type=auto",
+    "NormalizeSeparators:enabled=True:separator=space:space_count=4",
+    "NormalizeNewLines:enabled=True",
+    "OrderSettings:enabled=True",
+    "OrderSettingsSection:enabled=True",
+    "NormalizeTags:enabled=True:normalize_case=True:case=lower"
+]

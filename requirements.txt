@@ -1,0 +1,13 @@
+# Robot Framework Core
+robotframework>=7.0
+robotframework-seleniumlibrary>=6.0
+
+# Linting & Formatting
+robotframework-robocop>=7.0
+robotframework-tidy>=4.0
+
+# Parallel Execution
+robotframework-pabot>=2.0
+
+# Browser Drivers
+webdrivermanager>=0.10

@@ -1,0 +1,59 @@
+# Test Results
+Results/*.png
+Results/pabot_results/
+
+# Keep latest test results for evidence (technical test)
+# Results/output.xml
+# Results/log.html
+# Results/report.html
+
+# Root level test results (ignore)
+output.xml
+log.html
+report.html
+interactive_console_output.xml
+
+# Pabot
+pabot_results/
+.pabotsuitenames
+
+# Environment
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots (all locations)
+selenium-screenshot-*.png
+screenshot-success-*.png
+screenshot-failure-*.png
+
+# Logs
+geckodriver*.log
+chromedriver*.log
+
+# Robot Framework Cache
+.robocop_cache/
+*.msgpack
+
+# Temporary files
+*.tmp
+*.bak
+*~

@@ -1,0 +1,5 @@
+# This file ensures the Pages/ directory is tracked by git
+# This folder contains Page Object Model files:
+# - el_*.robot for element locators
+# - key_*.robot for keywords
+# - suite_*.robot for suite keywords

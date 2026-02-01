@@ -1,0 +1,18 @@
+[tool.robot]
+pythonpath = [
+    ".",
+    "Pages",
+    "Config",
+    "Tests"
+]
+
+[tool.robot.language-server]
+python = ".venv/bin/python3"
+
+[tool.robocop]
+exclude = [
+    "LEN28",
+    "section-variable-not-uppercase",
+    "too-many-return-values",
+    "too-many-arguments"
+]

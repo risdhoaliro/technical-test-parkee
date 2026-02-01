@@ -1,0 +1,7 @@
+--exclude=LEN28
+--exclude=MISC06
+--exclude=section-variable-not-uppercase
+--exclude=too-many-return-values
+--exclude=too-many-arguments
+--configure=line-too-long:line_length:150
+--configure=too-many-calls-in-test-case:max_calls:15

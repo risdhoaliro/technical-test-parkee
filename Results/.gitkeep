@@ -1,0 +1,5 @@
+# This file ensures the Results/ folder is tracked by git
+# Test execution outputs will be stored here:
+# - log.html
+# - report.html
+# - output.xml
